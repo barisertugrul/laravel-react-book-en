@@ -5,6 +5,7 @@ The working project for every chapter of the book lives in this repository.
 | Chapter | Project | Folder | Tag |
 |---|---|---|---|
 | 1 | QR Menu | `projects/01-qr-menu` | `chapter-01` |
+| 2 | Digital Business Card SaaS | `projects/02-business-card` | `chapter-02` |
 
 More chapters are added as the English edition progresses.
 
